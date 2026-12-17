@@ -1,0 +1,68 @@
+{
+  "name": "NOVA 0.5",
+  "blender": "4.5.18 LTS",
+  "motion": "original studio study, animated in Blender with AI-assisted Python",
+  "resolution": [
+    1024,
+    576
+  ],
+  "frame_rate": 24,
+  "frames": 168,
+  "shots": [
+    {
+      "shot": 1,
+      "frames": [
+        1,
+        30
+      ],
+      "camera": "precision"
+    },
+    {
+      "shot": 2,
+      "frames": [
+        31,
+        57
+      ],
+      "camera": "recoil"
+    },
+    {
+      "shot": 3,
+      "frames": [
+        58,
+        81
+      ],
+      "camera": "knurl"
+    },
+    {
+      "shot": 4,
+      "frames": [
+        82,
+        103
+      ],
+      "camera": "shoulder"
+    },
+    {
+      "shot": 5,
+      "frames": [
+        104,
+        130
+      ],
+      "camera": "push"
+    },
+    {
+      "shot": 6,
+      "frames": [
+        131,
+        168
+      ],
+      "camera": "form"
+    }
+  ],
+  "geometry_objects": 99,
+  "external_assets": 0,
+  "sha256": {
+    "assembly.mp4": "6d4dfc92cc3745dff6a3a39daac6cbe750c62332ebbc3aed0c95d291ec93eaa3",
+    "preview.webp": "bbea0772443f6fbc56d23967146537d31fe58a3b68b72c2f4dc86bc67dbb774f",
+    "frames.jpg": "772367a665c8207b58b61f7df2fa957c311006974c854c497f8aa9388fb9abb2"
+  }
+}
